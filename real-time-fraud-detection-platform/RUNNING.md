@@ -12,4 +12,4 @@ Follow the root README and the load-test guide. Confirm health before sending a 
 
 The complete stack needs its database and supporting services. Use only synthetic transaction data for a public demo.
 
-Deployment and walkthrough status: pending. This runbook describes the source layout and setup requirements. A production URL and recording should be added after the exact workflow has passed a live end-to-end test.
+[Verified browser sample](https://portfolio-project-sample-demos.vercel.app/real-time-fraud-detection-platform/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.

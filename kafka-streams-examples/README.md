@@ -412,3 +412,15 @@ make it compile.  Check this README as well as [pom.xml](pom.xml) for any such i
 # License
 
 Usage of this image is subject to the license terms of the software contained within. Please refer to Confluent's Docker images documentation [reference](https://docs.confluent.io/platform/current/installation/docker/image-reference.html) for further information. The software to extend and build the custom Docker images is available under the Apache 2.0 License.
+
+## Live sample-data demo
+
+[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/kafka-streams-examples/)
+
+Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
+
+Continuous operation requires a broker and worker host. See [Running](RUNNING.md) for the scope of the original runtime.
+
+- [Silent subtitled walkthrough](docs/videos/silent-subtitled.mp4)
+- [Narrated live walkthrough](docs/videos/narrated-live.mp4)
+- [Narrated architecture animation](docs/videos/animated-narrated.mp4)

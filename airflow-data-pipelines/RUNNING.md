@@ -12,4 +12,4 @@ Inspect examples/requirements.txt and examples/Dockerfile. Validate DAG parsing 
 
 Scheduled hosting needs an Airflow environment and scoped connection settings.
 
-Deployment and walkthrough status: pending. This runbook describes the source layout and setup requirements. A production URL and recording should be added after the exact workflow has passed a live end-to-end test.
+[Verified browser sample](https://portfolio-project-sample-demos.vercel.app/airflow-data-pipelines/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.

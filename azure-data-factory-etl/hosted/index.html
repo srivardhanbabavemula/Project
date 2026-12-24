@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="./demo.css">
+<script src="./demo.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Synthetic sample workflow</p>
+    <h1 id="title"></h1>
+    <p id="description"></p>
+  </header>
+  <section aria-labelledby="run-title">
+    <h2 id="run-title">Run the demo</h2>
+    <div class="actions">
+      <button type="button" data-variant="0">Sample A</button>
+      <button type="button" data-variant="1">Sample B</button>
+    </div>
+    <pre id="result" aria-live="polite">Choose a sample to see the output.</pre>
+  </section>
+  <section id="architecture" aria-labelledby="flow-title">
+    <h2 id="flow-title">Data flow</h2>
+    <ol id="flow"></ol>
+    <p id="scope"></p>
+    <details id="implementation">
+      <summary>View the demo code</summary>
+      <pre id="code"></pre>
+    </details>
+  </section>
+</main>
+</body>
+</html>

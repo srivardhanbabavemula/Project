@@ -12,4 +12,4 @@ Start from an existing example and run it against a local HTML fixture or an exp
 
 A hosted demo can use a fixed local fixture. Live scraping needs target permission and rate limits.
 
-Deployment and walkthrough status: pending. This runbook describes the source layout and setup requirements. A production URL and recording should be added after the exact workflow has passed a live end-to-end test.
+[Verified browser sample](https://portfolio-project-sample-demos.vercel.app/web-scraping-pipeline/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.

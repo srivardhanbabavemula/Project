@@ -1,0 +1,9 @@
+:root{font-family:system-ui,sans-serif;color:#ebf1fb;background:#111b2b;font-size:16px;color-scheme:dark}
+body{margin:0}main{max-width:920px;margin:auto;padding:42px 24px 64px}
+header{margin-bottom:32px}.eyebrow{color:#8ce9d1;font-weight:650;letter-spacing:.07em;text-transform:uppercase;font-size:.85rem}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.1;margin:9px 0}h2{margin-top:0;font-size:1.25rem}
+p{line-height:1.55;max-width:75ch;color:#c0cdde}section{border:1px solid #405875;background:#18263b;border-radius:10px;padding:22px;margin:16px 0}
+.actions{display:flex;flex-wrap:wrap;gap:9px}button{font:inherit;font-weight:650;background:#8ce9d1;color:#102b33;border:0;border-radius:6px;padding:10px 17px;cursor:pointer}
+button[aria-pressed="true"]{outline:2px solid #f4f7ff;outline-offset:3px}pre{margin-bottom:0;padding:16px;border-radius:7px;background:#0d1725;color:#e0f3ff;min-height:28px;overflow:auto;line-height:1.4}
+ol{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}li{border:1px solid #4d698d;border-radius:6px;padding:8px 10px;color:#e5f5ff}
+summary{color:#8ce9d1;cursor:pointer;font-weight:650}

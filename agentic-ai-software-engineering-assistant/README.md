@@ -389,3 +389,15 @@ Questions and architecture ideas belong in [Discussions](https://github.com/Igna
 ---
 
 **Stack:** Python 3.11+ · FastAPI · LangGraph · LangChain · OpenAI · PostgreSQL · pgvector · Alembic · Pydantic v2 · Docker · pytest · Ruff · MyPy
+
+## Live sample-data demo
+
+[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/agentic-ai-software-engineering-assistant/)
+
+Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
+
+A public demo requires scoped model credentials and restricted agent tools. See [Running](RUNNING.md) for the scope of the original runtime.
+
+- [Silent subtitled walkthrough](docs/videos/silent-subtitled.mp4)
+- [Narrated live walkthrough](docs/videos/narrated-live.mp4)
+- [Narrated architecture animation](docs/videos/animated-narrated.mp4)

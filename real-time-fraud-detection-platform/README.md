@@ -461,3 +461,15 @@ MIT License - See [LICENSE](LICENSE) for details
 ---
 
 **⭐ If this project helped you learn, please consider starring it!**
+
+## Live sample-data demo
+
+[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/real-time-fraud-detection-platform/)
+
+Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
+
+The complete stack needs its database and supporting services. Use only synthetic transaction data for a public demo. See [Running](RUNNING.md) for the scope of the original runtime.
+
+- [Silent subtitled walkthrough](docs/videos/silent-subtitled.mp4)
+- [Narrated live walkthrough](docs/videos/narrated-live.mp4)
+- [Narrated architecture animation](docs/videos/animated-narrated.mp4)
