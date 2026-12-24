@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VADER Sentiment Analysis</title>
+<style>
+body{margin:auto;padding:48px 24px;max-width:720px;font:19px/1.55 system-ui;background:#121b2a;color:#edf2f8}
+button{padding:10px 18px;margin:0 8px 8px 0;font:inherit;border:1px solid #859bb8;border-radius:6px;background:#213652;color:white}
+pre{padding:20px;border:1px solid #5c7595;border-radius:8px;min-height:140px;white-space:pre-wrap}p{max-width:55ch}
+</style>
+<h1>VADER Sentiment Analysis</h1>
+<p>Choose a sample to see how the analyzer scores its tone.</p>
+<button data-sample="positive">Positive</button>
+<button data-sample="mixed">Mixed</button>
+<button data-sample="negative">Negative</button>
+<pre id="result" aria-live="polite">Select a sample.</pre>
+<script>
+const result=document.querySelector('#result');
+for (const button of document.querySelectorAll('[data-sample]')) {
+  button.addEventListener('click',async()=>{
+    result.textContent='Scoring…';
+    try {
+      const response=await fetch('/api/score/'+button.dataset.sample);
+      if (!response.ok) throw new Error('Score request failed.');
+      const data=await response.json();
+      result.textContent=data.sample+'\n\n'+Object.entries(data.scores)
+        .map(([key,value])=>key+': '+value.toFixed(3)).join('\n');
+    } catch (error) { result.textContent=error.message; }
+  });
+}
+</script>
+</html>
