@@ -4,7 +4,7 @@ See [Running](RUNNING.md) for prerequisites and the local workflow. The [archite
 
 ## Live sample-data demo
 
-[Document QA sample and upstream framework collections](https://rag-ai-document-qa.vercel.app/)
+[RAG AI Document QA](https://rag-ai-document-qa.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
