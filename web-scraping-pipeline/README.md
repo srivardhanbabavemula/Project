@@ -4,7 +4,7 @@ See [Running](RUNNING.md) for prerequisites and the local workflow. The [archite
 
 ## Live sample-data demo
 
-[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/web-scraping-pipeline/)
+[Requests and Scrapy source collections](https://web-scraping-pipeline-alpha.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
