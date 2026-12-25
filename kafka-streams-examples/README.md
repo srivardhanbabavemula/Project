@@ -415,7 +415,7 @@ Usage of this image is subject to the license terms of the software contained wi
 
 ## Live sample-data demo
 
-[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/kafka-streams-examples/)
+[Kafka Streams examples and Docker dependencies](https://kafka-streams-examples.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
