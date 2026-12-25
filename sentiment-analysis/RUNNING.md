@@ -5,4 +5,4 @@
 3. Deploy the contents of the hosted folder as a dedicated Vercel project with the CLI. Run vercel --prod from the hosted directory.
 4. Open the HTTPS production URL and repeat the same check before sharing the link.
 
-[Current production demo](https://portfolio-vader-sentiment-analysis.vercel.app/)
+[VADER Sentiment Analysis](https://vader-sentiment-analysis.vercel.app/)

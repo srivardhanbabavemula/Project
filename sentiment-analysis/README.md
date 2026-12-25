@@ -2,7 +2,7 @@
 
 ## Hosted portfolio demo
 
-[Open the live demo](https://portfolio-vader-sentiment-analysis.vercel.app/)
+[VADER Sentiment Analysis](https://vader-sentiment-analysis.vercel.app/)
 
 Scores three built-in sentences using VADER and displays positive, neutral, negative, and compound scores.
 
