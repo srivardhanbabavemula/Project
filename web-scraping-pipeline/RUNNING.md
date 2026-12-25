@@ -12,4 +12,4 @@ Start from an existing example and run it against a local HTML fixture or an exp
 
 A hosted demo can use a fixed local fixture. Live scraping needs target permission and rate limits.
 
-[Requests and Scrapy source collections](https://web-scraping-pipeline-alpha.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
+[Web Scraping Pipeline](https://web-scraping-pipeline-alpha.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
