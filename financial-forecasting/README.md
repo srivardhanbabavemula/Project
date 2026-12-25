@@ -4,7 +4,7 @@ See [Running](RUNNING.md) for prerequisites and the local workflow. The [archite
 
 ## Live sample-data demo
 
-[Forecasting and data-analysis source collections](https://financial-forecasting-flax.vercel.app/)
+[Financial Forecasting](https://financial-forecasting-flax.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
