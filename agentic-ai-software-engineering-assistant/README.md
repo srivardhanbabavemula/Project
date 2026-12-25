@@ -392,7 +392,7 @@ Questions and architecture ideas belong in [Discussions](https://github.com/Igna
 
 ## Live sample-data demo
 
-[FastAPI software engineering assistant](https://agentic-ai-software-engineering-assistant.vercel.app/)
+[Agentic AI Software Engineering Assistant](https://agentic-ai-software-engineering-assistant.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
