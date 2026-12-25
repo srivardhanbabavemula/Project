@@ -464,7 +464,7 @@ MIT License - See [LICENSE](LICENSE) for details
 
 ## Live sample-data demo
 
-[Containerized fraud scoring and dashboard](https://real-time-fraud-detection-platform-three.vercel.app/)
+[Real-Time Fraud Detection Platform](https://real-time-fraud-detection-platform-three.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 

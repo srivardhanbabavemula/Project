@@ -12,4 +12,4 @@ Follow the root README and the load-test guide. Confirm health before sending a 
 
 The complete stack needs its database and supporting services. Use only synthetic transaction data for a public demo.
 
-[Containerized fraud scoring and dashboard](https://real-time-fraud-detection-platform-three.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
+[Real-Time Fraud Detection Platform](https://real-time-fraud-detection-platform-three.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
