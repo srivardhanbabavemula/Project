@@ -12,4 +12,4 @@ Choose one documented example in data-analysis or gluonts and reproduce it with 
 
 Select a concrete forecast example and a licensed or synthetic dataset for hosting.
 
-[Verified browser sample](https://portfolio-project-sample-demos.vercel.app/financial-forecasting/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
+[Forecasting and data-analysis source collections](https://financial-forecasting-flax.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
