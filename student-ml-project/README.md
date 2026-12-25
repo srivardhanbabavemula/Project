@@ -4,7 +4,7 @@ See [Running](RUNNING.md) for prerequisites and the local workflow. The [archite
 
 ## Live sample-data demo
 
-[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/student-ml-project/)
+[Scikit-learn source collection](https://student-ml-project-ten.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
