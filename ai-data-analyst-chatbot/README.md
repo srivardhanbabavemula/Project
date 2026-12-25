@@ -4,7 +4,7 @@ See [Running](RUNNING.md) for prerequisites and the local workflow. The [archite
 
 ## Live sample-data demo
 
-[Vendored PandasAI framework](https://ai-data-analyst-chatbot.vercel.app/)
+[AI Data Analyst Chatbot](https://ai-data-analyst-chatbot.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
