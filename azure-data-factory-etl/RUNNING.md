@@ -12,4 +12,4 @@ Start in core/README.md. Review the sample links and parameterize the source and
 
 Live execution needs an authorized Azure account and scoped linked services.
 
-[Azure Data Factory core samples](https://azure-data-factory-etl.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
+[Azure Data Factory ETL](https://azure-data-factory-etl.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.

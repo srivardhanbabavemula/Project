@@ -4,7 +4,7 @@ See [Running](RUNNING.md) for prerequisites and the local workflow. The [archite
 
 ## Live sample-data demo
 
-[Azure Data Factory core samples](https://azure-data-factory-etl.vercel.app/)
+[Azure Data Factory ETL](https://azure-data-factory-etl.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
